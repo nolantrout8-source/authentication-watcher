@@ -1,4 +1,3 @@
-"""Detect suspicious SSH login activity in OpenSSH auth logs."""
 import argparse, re
 from collections import defaultdict, deque
 from datetime import datetime, timedelta
